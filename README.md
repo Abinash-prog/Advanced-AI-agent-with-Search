@@ -1,0 +1,1 @@
+Activate the env = .venv\Scripts\Activate
